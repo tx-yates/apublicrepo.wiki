@@ -23,14 +23,14 @@ Tiny containers are the way application logic is deployed in Nubix. A tiny conta
 Tiny containers are then deployed to Nubix container-runtimes via the Orchestration Hub. The process of setting up a container-runtime is platform specific. See the links in the sidebar for the Raspberry Pi, Beaglebone Black or different flavors of Linux for how to deploy a Nubix container-runtime.
 
 # Essentials
-Getting started with Raspberry Pi
-Pipeline data model
-Using the metricsBatch
+- Getting started with Raspberry Pi
+- Pipeline data model
+- Using the metricsBatch
 # Tiny Services
-Using GPIO
-Data management using local storage
+- Using GPIO
+- Data management using local storage
 # Advanced Features
-Build your own I²C component driver
-Using attached InfluxDB
-Using attached Redis
-Using I²C
+- Build your own I²C component driver
+- Using attached InfluxDB
+- Using attached Redis
+- Using I²C
