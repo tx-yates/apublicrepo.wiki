@@ -17,6 +17,29 @@ Typically, a pipeline will read a piece of data from a sensor, do some operation
 
 Using the metricsBatch describes how to read and process data from a sensor.
 
+<table>
+  <tr>
+    <th># Tiny Containers</th>
+    <th># Tiny Services</th>
+    <th># Advanced Concepts</th>
+  </tr>
+  <tr>
+    <td>link TC 1</td>
+    <td>link TS 1</td>
+    <td>link AC 1</td>
+  </tr>
+  <tr>
+    <td>link TC 2</td>
+    <td>link TS 2</td>
+    <td>link AC 2</td>
+  </tr>
+  <tr>
+    <td>link TC 3</td>
+    <td>link TS 3</td>
+    <td>link AC 3</td>
+  </tr>
+</table>
+
 # Tiny Containers
 Tiny containers are the way application logic is deployed in Nubix. A tiny container is a set of pipelines. There is no code involved in creating a tiny container -- they are configured within the Nubix Orchestration Hub. It is a simple process consisting of creating and naming a container in the UI, then specifying which pipelines to include in the container.
 
