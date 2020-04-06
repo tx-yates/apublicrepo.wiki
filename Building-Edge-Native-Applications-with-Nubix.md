@@ -6,7 +6,7 @@
 
 Building your first app can be a daunting task. This page is intended to help you find the critical information you need to get started.
 
-Pipelines
+#Pipelines
 Pipelines are the basic unit of development within Nubix and are created using the Nubix Orchestration Hub. Pipelines are created using both pre-packaged components Nubix calls Tiny Services as well as custom code. Custom code is written in Lua (a popular language for embedded development).
 
 Typically, a pipeline will read a piece of data from a sensor, do some operations on that data, then perform an action based on the results and/or store the results. For example, a simple pipeline would consist of stages:
